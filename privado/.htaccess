@@ -1,0 +1,7 @@
+AuthType Basic
+
+AuthName "Zona Privada - Actividad .htaccess"
+
+AuthUserFile "C:/xampp/htdocs/actividad_htaccess/privado/.htpasswd"
+
+Require valid-user 
