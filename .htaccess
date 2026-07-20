@@ -1,0 +1,8 @@
+RewriteEngine On
+
+ErrorDocument 404 /actividad_htaccess/error404.html
+
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://localhost:1443%{REQUEST_URI} [L,R=301]
+
+RewriteRule ^producto/([0-9]+)/?$ producto.php?id=$1 [L,QSA] 
